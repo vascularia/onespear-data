@@ -1,1 +1,1 @@
-{"source":"EUMETSAT \u2014 MTG Lightning Imager, LI-2-LFL","attribution":"\u00a9 EUMETSAT","generated":"2027-01-02T09:50:00Z","fenetreMin":60,"bbox":{"latS":20.0,"latN":72.0,"lonW":-45.0,"lonE":45.0},"lat":[49502,44461,47299],"lon":[-956,13033,-3991],"age":[191,219,1498]}
+{"source":"EUMETSAT \u2014 MTG Lightning Imager, LI-2-LFL","attribution":"\u00a9 EUMETSAT","generated":"2027-01-02T10:00:00Z","fenetreMin":60,"bbox":{"latS":20.0,"latN":72.0,"lonW":-45.0,"lonE":45.0},"lat":[49491,49499,49502,44461,47299],"lon":[-921,-932,-956,13033,-3991],"age":[269,470,791,819,2098]}
